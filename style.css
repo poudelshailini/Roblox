@@ -1,0 +1,16 @@
+body{
+    height: 100vh;
+    background: linear-gradient(gray,black);
+    color: white;
+}
+input{
+    height: 5vh;
+    width: 250px;
+    
+}
+button{
+    color: rgb(255, 255, 255);
+    background-color: green;
+    width: 100px;
+    height: 6vh;
+}
